@@ -1,6 +1,4 @@
-# Pitch Exercise Results:
-
-<br>
+# Pitch Exercise Results
 
 ## ***Final Inspiration Statement***
 
