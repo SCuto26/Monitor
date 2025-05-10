@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7A0750D92DCEF29400531B16 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 7A0750D82DCEF29400531B16 /* FirebaseAuth */; };
+		7A0750DB2DCEF29400531B16 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 7A0750DA2DCEF29400531B16 /* FirebaseFirestore */; };
+		7AB3B7562DC9C3BE0043DF94 /* FirebaseAuthUI in Frameworks */ = {isa = PBXBuildFile; productRef = 7AB3B7552DC9C3BE0043DF94 /* FirebaseAuthUI */; };
+		7AB3B7582DC9C3BE0043DF94 /* FirebaseEmailAuthUI in Frameworks */ = {isa = PBXBuildFile; productRef = 7AB3B7572DC9C3BE0043DF94 /* FirebaseEmailAuthUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		7AB3B6F82DC9B8570043DF94 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +59,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7AB3B7582DC9C3BE0043DF94 /* FirebaseEmailAuthUI in Frameworks */,
+				7A0750DB2DCEF29400531B16 /* FirebaseFirestore in Frameworks */,
+				7A0750D92DCEF29400531B16 /* FirebaseAuth in Frameworks */,
+				7AB3B7562DC9C3BE0043DF94 /* FirebaseAuthUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +123,10 @@
 			);
 			name = Monitor;
 			packageProductDependencies = (
+				7AB3B7552DC9C3BE0043DF94 /* FirebaseAuthUI */,
+				7AB3B7572DC9C3BE0043DF94 /* FirebaseEmailAuthUI */,
+				7A0750D82DCEF29400531B16 /* FirebaseAuth */,
+				7A0750DA2DCEF29400531B16 /* FirebaseFirestore */,
 			);
 			productName = Monitor;
 			productReference = 7AB3B6E72DC9B8520043DF94 /* Monitor.app */;
@@ -195,6 +210,10 @@
 			);
 			mainGroup = 7AB3B6DE2DC9B8510043DF94;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7AB3B7542DC9C3BE0043DF94 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */,
+				7A0750D72DCEF29400531B16 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7AB3B6E82DC9B8520043DF94 /* Products */;
 			projectDirPath = "";
@@ -274,6 +293,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -337,6 +357,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -558,6 +579,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7A0750D72DCEF29400531B16 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.21.0;
+			};
+		};
+		7AB3B7542DC9C3BE0043DF94 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/FirebaseUI-iOS.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7A0750D82DCEF29400531B16 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A0750D72DCEF29400531B16 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		7A0750DA2DCEF29400531B16 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A0750D72DCEF29400531B16 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		7AB3B7552DC9C3BE0043DF94 /* FirebaseAuthUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AB3B7542DC9C3BE0043DF94 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */;
+			productName = FirebaseAuthUI;
+		};
+		7AB3B7572DC9C3BE0043DF94 /* FirebaseEmailAuthUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AB3B7542DC9C3BE0043DF94 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */;
+			productName = FirebaseEmailAuthUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7AB3B6DF2DC9B8510043DF94 /* Project object */;
 }
